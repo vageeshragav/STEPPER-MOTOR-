@@ -69,9 +69,9 @@ L1:      DEC DX
 
 DATA:    DB 09H, 05H, 06H, 0AH ; Array of data
 ## OUTPUT OF THE PROGRAM:
+<img width="963" height="1102" alt="WhatsApp Image 2026-12-09 at 10 35 09 AM" src="https://github.com/user-attachments/assets/fd0cb5a3-53c9-4eb8-8b92-769e14ead8d8" />
 
-<img width="1397" height="708" alt="image" src="https://github.com/user-attachments/assets/d7f451d5-049c-4030-b0a1-cd3775623bdf" />
-
+<img width="993" height="483" alt="WhatsApp Image 2026-12-09 at 10 35 11 AM" src="https://github.com/user-attachments/assets/5f850f9f-66fd-462c-b4ca-de5a07dcde1c" />
 
 
 ## RESULT
